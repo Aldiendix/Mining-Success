@@ -2,12 +2,13 @@
 
 Affine is Bittensor subnet 120, an open competition to make one shared reasoning model better. Its rules changed many times during 2026. For most of the year, the best submission was crowned "king", and the most recent kings shared the subnet's pay.
 
-Our first crown came on 8 July 2026, and we kept mining Affine through both of its major versions. This page tells the story through public records, mainly the subnet's pay history on the Bittensor chain. How we build our submissions is not covered here. All times are UTC.
+We first reached #1 on Affine in March 2026 and won again in many of its later formats, across both of its major versions. This page tells the story through public records, mainly the subnet's pay history on the Bittensor chain. How we build our submissions is not covered here. All times are UTC.
 
 ## Scoreboard
 
 | | |
 |---|---|
+| #1 on Affine in its early-2026 format | **3 times**: 15–17 March, 27 March and 14 April 2026, each with about half of the subnet's miner pay |
 | Kings crowned and paid | **17** (4 from July to September, 8 from late October to early November, 5 from mid-November to December) |
 | 100% of the competition's miner pay | **Twice**: 26–29 September 2026 (3 days, as the only paid king) and 28–30 November 2026 (about a day) |
 | Most king seats held at once | **6 of 10** (1 November 2026, 60% of the pay) |
@@ -17,7 +18,9 @@ Our first crown came on 8 July 2026, and we kept mining Affine through both of i
 
 ## The journey
 
-**First crown (July 2026).** In mid-2026 Affine paid its five most recent kings an equal 20% each. Our first crown came on 8 July, and our model kept its paid king seat for 13 days, until 21 July.
+**First #1 (March–April 2026).** In early 2026 Affine ranked its miners and paid them on a sliding scale: about half of the pay to #1, a quarter to #2, and so on. Our models reached #1 three times: for about two days from 15 March, again on 27 March, and on 14 April, each time with about half of the subnet's miner pay.
+
+**First crown of the king era (July 2026).** By mid-2026 Affine paid its five most recent kings an equal 20% each. Our first crown in this format came on 8 July, and our model kept its paid king seat for 13 days, until 21 July.
 
 **Second crown (August).** Our next king was crowned on 6 August and held its seat for 9 days, until 16 August.
 
