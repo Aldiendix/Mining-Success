@@ -5,7 +5,7 @@ Our results mining on Bittensor subnets, told through public records: each subne
 | Subnet | Period | Highlights | Story |
 |---|---|---|---|
 | **SN120 Affine**: improve one shared reasoning model | March–December 2026 | #1 three times in March–April; 17 kings crowned from July to December; 100% of the competition's miner pay twice; 6 of 10 king seats at once | [sn120/](sn120/) |
-| **SN3 Teutonic**: pretraining, king of the hill | December 2026 – now | #1 by pay in 26 of 57 epochs; 100% of the pay in 4 epochs; #1 in a field of 23 miners | [sn3/](sn3/) |
+| **SN3 Teutonic**: pretraining, king of the hill | December 2026 – now | #1 by pay in 28 of 83 epochs; 100% of the pay in 4 epochs; #1 in a field of 23 miners | [sn3/](sn3/) |
 | **SN137 Prexon**: faster text generation | December 2026 | 3 crowns, including the subnet's first paid winner; 85% of the miners' pay at once | [sn137/](sn137/) |
 | **SN97 Distil**: model distillation | April 2026 | 4 crowns in 9 days, each with 100% of the miners' pay | [sn97/](sn97/) |
 | **SN68 NOVA**: drug discovery | February – April 2026 | Our own algorithm DPEX-DJA, published openly; a round win two days after publishing | [sn68/](sn68/) |
@@ -37,6 +37,7 @@ All dates are UTC.
 | 18 December 2026 | SN137 | Two more crowns in one day; 1st and 2nd place at once (85% of the miners' pay) |
 | 20 December 2026 | SN3 | Joined Teutonic |
 | 21–23 December 2026 | SN3 | #1 in 26 of the first 57 epochs; 100% of the pay in epochs 4, 9, 11 and 39 |
+| 24 December 2026 | SN3 | Back at #1 in epochs 79 and 80 under the validator's new scoring rule |
 
 ## How we work
 
