@@ -8,6 +8,7 @@ Our results mining on Bittensor subnets, told through public records: each subne
 | **SN3 Teutonic**: pretraining, king of the hill | December 2026 – now | #1 by pay in 28 of 83 epochs; 100% of the pay in 4 epochs; #1 in a field of 23 miners | [sn3/](sn3/) |
 | **SN137 Prexon**: faster text generation | December 2026 | 3 crowns, including the subnet's first paid winner; 85% of the miners' pay at once | [sn137/](sn137/) |
 | **SN97 Distil**: model distillation | April 2026 | 4 crowns in 9 days, each with 100% of the miners' pay | [sn97/](sn97/) |
+| **SN1 Apex**: open algorithm competitions | January – April 2026 | #1 in an Apex competition 10 times; more than 7 days at #1 in total; about 85% of the miners' pay while leading the larger competition | [sn1/](sn1/) |
 | **SN68 NOVA**: drug discovery | February – April 2026 | Our own algorithm DPEX-DJA, published openly; a round win two days after publishing | [sn68/](sn68/) |
 
 ## Timeline
@@ -16,12 +17,16 @@ All dates are UTC.
 
 | Date | Subnet | Milestone |
 |---|---|---|
+| 3 January 2026 | SN1 | First #1 in an Apex competition |
+| 4–6 February 2026 | SN1 | About 41 hours at #1 in an Apex competition |
 | 27 February 2026 | SN68 | DPEX-DJA, our own search algorithm, published |
 | 1 March 2026 | SN68 | NOVA round win with DPEX-DJA |
+| 5–7 March 2026 | SN1 | #1 in both of Apex's competitions within three days |
 | 15–17 March 2026 | SN120 | #1 on Affine for about two days, with about half of the miner pay |
 | 27 March 2026 | SN120 | #1 on Affine again |
 | 6–7 April 2026 | SN97 | Two Distil crowns, each with 100% of the miners' pay |
 | 13–14 April 2026 | SN97 | Two more Distil crowns |
+| 13–14 April 2026 | SN1 | #1 in Apex's larger competition for the 6th time |
 | 14 April 2026 | SN120 | #1 on Affine for the third time |
 | 8 July 2026 | SN120 | Affine crown; the king seat stays paid for 13 days |
 | 6 August 2026 | SN120 | Crown, paid for 9 days |
